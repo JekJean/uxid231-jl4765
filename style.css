@@ -106,8 +106,7 @@ footer {
     font-size: var(--font-size-small);
 }
 
-.projects, 
-.projectslong {
+.projects {
 /*     background-color: var(--matte-black);
      color: var(--background); */ 
     padding: 2.5% 0%;
@@ -118,12 +117,13 @@ footer {
     width: 50%;
     height: auto;
     display: block;
+    filter: drop-shadow(0 3px 7px var(--matte-black));
 }
 
-.projectslong img {
-    width: 100%;
+.projects img.projectslong {
+    width: 80%;
     height: auto;
-    display: block;
+    border: 1px solid red;
 }
 
 
