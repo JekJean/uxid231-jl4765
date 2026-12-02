@@ -16,6 +16,7 @@
     --font-height-small: 1.25rem;
     --font-height-normal: 1.5rem;
     /* Spacing System */
+    --space-tiny: .25rem;
     --space-small: .5rem;
     --space-base: 1rem;
     --space-large: 1.5rem;
@@ -90,6 +91,11 @@ footer {
 }
 
 /* Projects Labels */
+.projectgroup .projects {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
 .projects {
     display: flex;
     align-items: center;
@@ -104,6 +110,14 @@ footer {
     width: 50%;
     padding: var(--space-base);
     font-size: var(--font-size-small);
+}
+
+.projectdesc h2{
+    margin: 0 0 var(--space-tiny);
+}
+
+.projectdesc p{
+    margin: var(--space-base) 0 0;
 }
 
 .projects {
@@ -121,11 +135,16 @@ footer {
 }
 
 .projects img.projectslong {
-    width: 80%;
+    width: 50%;
     height: auto;
-    border: 1px solid red;
 }
 
+.projectiteration {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
 
 /*//About Styles//*/
 /* About Segments */
