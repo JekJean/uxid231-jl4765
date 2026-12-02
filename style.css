@@ -77,6 +77,18 @@ footer {
     margin-inline: auto;
 }
 /*//Projects Styles//*/
+.introsection {
+    border-bottom: 1px solid var(--matte-black)
+}
+
+.justifiedtext {
+    font-size: var(--font-size-small);
+    margin-left: 50%;
+    margin-right: 3%;
+    max-width: 50ch;
+    text-align: justify;
+}
+
 /* Projects Labels */
 figcaption {
     text-align: center;
@@ -84,10 +96,8 @@ figcaption {
 }
 /* Projects Page Horizontal Scroll */
 .projects {
-    display: flex;
-    overflow-x: auto;
-    gap: 1.25rem;
-    align-items: flex-end;
+    border-bottom: 1px solid var(--matte-black)
+
 }
 
 /*//About Styles//*/
