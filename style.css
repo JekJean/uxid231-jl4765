@@ -90,15 +90,36 @@ footer {
 }
 
 /* Projects Labels */
-figcaption {
-    text-align: center;
-    padding: 0.75rem;
+.projectslong {
+    margin: 0;
+    padding: 0;
 }
-/* Projects Page Horizontal Scroll */
-.projects {
-    border-bottom: 1px solid var(--matte-black)
+
+.projects, 
+.projectslong {
+/*     background-color: var(--matte-black);
+    color: var(--background); */
+    padding-top: 3%;
 
 }
+
+.projects figure,
+.projectslong figure {
+    margin: 0;
+}
+
+.projects img {
+    width: 50%;
+    height: auto;
+    display: block;
+}
+
+.projectslong img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
 
 /*//About Styles//*/
 /* About Segments */
@@ -117,14 +138,12 @@ figcaption {
 
 /* Interactive states */
 nav a:hover,
-.button:hover,
-.projects:hover {
+.button:hover {
     color: var(--marker-blue);
 }
 
 nav a:focus-visible,
-.button:focus-visible,
-.projects:focus-visible {
+.button:focus-visible {
     color: var(--marker-blue);
 }
 
