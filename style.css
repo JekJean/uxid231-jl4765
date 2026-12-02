@@ -90,22 +90,28 @@ footer {
 }
 
 /* Projects Labels */
+.projects {
+    display: flex;
+    align-items: center;
+}
+
 .projectslong {
     margin: 0;
     padding: 0;
 }
 
+.projectdesc {
+    width: 50%;
+    padding: var(--space-base);
+    font-size: var(--font-size-small);
+}
+
 .projects, 
 .projectslong {
 /*     background-color: var(--matte-black);
-    color: var(--background); */
-    padding-top: 3%;
-
-}
-
-.projects figure,
-.projectslong figure {
-    margin: 0;
+     color: var(--background); */ 
+    padding: 2.5% 0%;
+    border-bottom: 1px solid var(--matte-black);
 }
 
 .projects img {
