@@ -79,7 +79,8 @@ footer {
 }
 /*//Projects Styles//*/
 .introsection {
-    border-bottom: 1px solid var(--matte-black)
+    border-bottom: 1px solid var(--matte-black);
+    padding-left: var(--space-base);
 }
 
 /* Projects Labels */
@@ -163,10 +164,7 @@ footer {
 }
 /* About Fonts */
 .about-text {
-    font-size: var(--font-size-large);
-    line-height: var(--font-height-small);
     max-width: 26ch;
-    text-align: center;
 }
 
 /* Interactive states */
