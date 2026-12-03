@@ -82,16 +82,20 @@ footer {
     border-bottom: 1px solid var(--matte-black)
 }
 
-
-
-
 /* Projects Labels */
 .projectgroup .projects {
     border-bottom: 0;
     padding-bottom: 0;
 }
+
 .projects.projectgroup {
     padding: 0;
+    overflow-x: auto;
+}
+
+.projects.projectgroup img,
+.projects.projectgroup .projectdesc {
+    flex-shrink: 0;
 }
 
 .projects {
