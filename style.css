@@ -148,6 +148,11 @@ footer {
     margin: 0;
 }
 
+.projects img.projfullheight {
+    height: 27.75rem;
+    width: auto;
+}
+
 .projectiteration {
     display: block;
     width: 100%;
@@ -155,16 +160,44 @@ footer {
     margin: 0;
 }
 
-/*//About Styles//*/
-/* About Segments */
-.about-section{
+/* About Styles */
+.about-block {
+    padding: var(--space-base);
+    border-bottom: 1px solid var(--matte-black);
+}
+
+.about-block p {
+    max-width: 60ch;
+    font-size: var(--font-size-small);
+}
+
+.about-block a {
+    color: var(--matte-black);
+}
+
+.about-section p {
+    max-width: 35ch;
+}
+.about-section {
     display: flex;
     align-items: center;
-    gap: 1rem;
+    gap: var(--space-base);
 }
-/* About Fonts */
-.about-text {
-    max-width: 26ch;
+
+.about-section img {
+    width: 40%;
+    min-width: 40%;
+    height: auto;
+}
+
+.about-photos {
+    display: flex;
+    gap: var(--space-small);
+}
+
+.about-photos img {
+    width: 30%;
+    height: auto;
 }
 
 /* Interactive states */
