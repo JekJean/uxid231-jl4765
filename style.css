@@ -82,18 +82,16 @@ footer {
     border-bottom: 1px solid var(--matte-black)
 }
 
-.justifiedtext {
-    font-size: var(--font-size-small);
-    margin-left: 50%;
-    margin-right: 3%;
-    max-width: 50ch;
-    text-align: justify;
-}
+
+
 
 /* Projects Labels */
 .projectgroup .projects {
     border-bottom: 0;
     padding-bottom: 0;
+}
+.projects.projectgroup {
+    padding: 0;
 }
 
 .projects {
@@ -137,6 +135,12 @@ footer {
 .projects img.projectslong {
     width: 50%;
     height: auto;
+}
+
+.projects img.frndsproj {
+    width: 70%;
+    height: auto;
+    margin: 0;
 }
 
 .projectiteration {
