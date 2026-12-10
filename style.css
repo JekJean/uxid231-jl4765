@@ -97,7 +97,8 @@ footer {
 
 .introsection p {
     font-size: var(--font-size-small);
-    max-width: 43ch;
+    max-width: 40ch;
+    margin-top: var(--space-tiny);
 }
 
 .introsection h1,
@@ -187,6 +188,10 @@ footer {
 .about-block {
     padding: var(--space-base);
     border-bottom: 1px solid var(--matte-black);
+}
+
+.about-block h2 {
+    font-size: var(--font-size-large);
 }
 
 .about-block p {
