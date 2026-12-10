@@ -2,7 +2,12 @@
 * { 
     box-sizing: border-box; 
 }
-
+/* Custom Fonts */
+@font-face {
+    font-family: "Gambarino";
+    src: url("assets/Gambarino-Regular.woff2") format("woff2");
+    font-display: swap;
+}
 /* Styling Token */
 :root {
     /* Color System */
@@ -13,7 +18,7 @@
     /* Font System Stack */
     --font-size-small: .8rem;
     --font-size-normal: 1.125rem;
-    --font-size-large: 1.4rem;
+    --font-size-large: 3rem;
     --font-height-small: 1.25rem;
     --font-height-normal: 1.5rem;
     /* Spacing System */
@@ -22,6 +27,8 @@
     --space-base: 1rem;
     --space-large: 1.5rem;
     --space-huge: 3rem;
+    /* Font System */
+    --font-family-heading: "Gambarino", serif;
 }
 
 /* //Basic styles// */
@@ -71,18 +78,28 @@ footer {
 }
 
 /*//Index Styles//*/
-
 .center-img {
     display: block;
     width: 100%;
     margin-inline: auto;
 }
+
 /*//Projects Styles//*/
 .introsection {
     border-bottom: 1px solid var(--matte-black);
     padding-left: var(--space-base);
 }
 
+.introsection h1 {
+    font-size: var(--font-size-large);
+    margin: 0;
+}
+
+.introsection h1,
+.about-block h2 {
+    font-family: var(--font-family-heading);
+    font-weight: 300;
+}
 /* Projects Labels */
 .projectgroup .projects {
     border-bottom: 0;
