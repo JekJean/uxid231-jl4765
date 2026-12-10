@@ -95,6 +95,10 @@ footer {
     margin: 0;
 }
 
+.introsection p {
+    font-size: var(--font-size-small);
+}
+
 .introsection h1,
 .about-block h2 {
     font-family: var(--font-family-heading);
