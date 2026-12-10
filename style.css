@@ -20,6 +20,7 @@
     --font-size-large: 2.8rem;
     --font-height-small: 1.25rem;
     --font-height-normal: 1.5rem;
+    --font-height-large: 3rem;
     /* Spacing System */
     --space-tiny: .25rem;
     --space-small: .5rem;
@@ -203,6 +204,7 @@ footer {
 .about-block h2 {
     font-size: var(--font-size-large);
     margin: 0;
+    line-height: var(--font-height-large);
 }
 
 .about-block p {
