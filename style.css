@@ -173,9 +173,18 @@ footer {
     margin: 0;
 }
 
-.projects img.projfullheight {
-    height: 27.75rem;
-    width: auto;
+.projects .projfullheight {
+    align-self: stretch;
+    position: relative;
+    width: 20rem;
+    flex-shrink: 0;
+}
+
+.projfullheight img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .projectiteration {
