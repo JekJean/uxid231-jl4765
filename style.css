@@ -9,6 +9,7 @@
     --background: #fffef6;
     --marker-blue: #002baa;
     --matte-black: #0f0e08;
+    -aqua-blue: aqua;
     /* Font System Stack */
     --font-size-small: .8rem;
     --font-size-normal: 1.125rem;
@@ -112,10 +113,12 @@ footer {
     width: 50%;
     padding: var(--space-base);
     font-size: var(--font-size-small);
+    color: var(--aqua)
 }
 
 .projectdesc h2{
     margin: 0 0 var(--space-tiny);
+    color: var(--aqua);
 }
 
 .projectdesc p{
@@ -125,6 +128,7 @@ footer {
 .projects {
     padding: 2.5% 0%;
     border-bottom: 1px solid var(--matte-black);
+    color: var(--aqua);
 }
 
 .projects img {
@@ -197,6 +201,9 @@ footer {
     height: auto;
 }
 
+.shadow-img {
+    filter: drop-shadow(2px 5px 3px grey);
+}
 /* Interactive states */
 nav a:hover,
 .button:hover {
