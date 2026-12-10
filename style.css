@@ -168,6 +168,7 @@ footer {
 
 .projects img.frndsproj {
     width: 70%;
+    min-width: 70%;
     height: auto;
     margin: 0;
 }
