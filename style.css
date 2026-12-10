@@ -192,6 +192,7 @@ footer {
 
 .about-block h2 {
     font-size: var(--font-size-large);
+    margin: 0;
 }
 
 .about-block p {
